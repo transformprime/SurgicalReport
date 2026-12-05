@@ -1,0 +1,15 @@
+# 防止常见敏感文件误提交（仍须人工审查）
+*.zip
+*.pptx
+*.json
+*.jpg
+*.jpeg
+*.png
+*.dcm
+*.dicom
+*.pdf
+backups/
+patients/
+private/
+.DS_Store
+__pycache__/
