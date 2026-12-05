@@ -17,4 +17,4 @@
 项目自有代码及文档采用 [MIT](LICENSE)；第三方代码保留各自许可，见 [第三方声明](THIRD_PARTY_NOTICES.md)。第三方授权覆盖仍有未确认事项。
 
 ## 作者与开发背景
-项目发起者、开发者及维护者：Huanganwei ([@transformprime](https://github.com/transformprime))。项目最初旨在减轻同学反复制作临床病例汇报的负担，由个人自主发起，借助 ChatGPT 完成开发和迭代，并由发起者实际测试。
+项目发起者、开发者及维护者：Huanganwei ([@transformprime](https://github.com/transformprime))。项目最初旨在减轻同学反复制作临床病例汇报的负担，由个人自主发起，与 ChatGPT 协作完成设计、代码实现、迭代及文档；发起者负责临床需求、产品决策、实际测试和维护。
